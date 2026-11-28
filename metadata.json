@@ -1,0 +1,6 @@
+{
+  "name": "AurumCut",
+  "description": "XAU/USD candlestick haircut zone detector and price-action marking workbench.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
